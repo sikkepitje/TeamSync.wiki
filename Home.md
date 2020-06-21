@@ -1,4 +1,6 @@
-# Teamsync v20200621
+# TeamSync
+
+21 april 2020 Paul Wiegmans <p.wiegmans@svok.nl>
 
 TeamSync is een PowerShell-script dat gegevens ophaalt uit Magister en overbrengt naar School Data Sync ten behoeve van een geautomatiseerde aanmaak van Teams in een Microsoft Office 365 omgeving. 
 
